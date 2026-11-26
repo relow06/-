@@ -1,0 +1,7 @@
+{
+  "name": "대발해제국 자동차 시뮬레이션",
+  "description": "현대 아반떼, 르노 필랑트, 쉐보레 트랙스 신차 구매, 발해제국 영토 경기도 고양시 구글지도 도로 주행 시뮬레이션(낮/밤 시야 모드), 개발자 월급 지급 시스템, 중고차 거래 장터",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

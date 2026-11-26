@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Plus Jakarta Sans', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+@keyframes goyangRainFall {
+  0% {
+    transform: translate3d(0, -12cqh, 0) skewX(-14deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  88% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(var(--rain-drift, -56px), 108cqh, 0) skewX(-14deg);
+    opacity: 0;
+  }
+}
+
+@keyframes goyangSnowFall {
+  0% {
+    transform: translate3d(0, -10cqh, 0) scale(0.85);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.92;
+  }
+  35% {
+    transform: translate3d(var(--snow-sway-a, 20px), 34cqh, 0) scale(1);
+  }
+  70% {
+    transform: translate3d(var(--snow-sway-b, -18px), 72cqh, 0) scale(0.95);
+  }
+  90% {
+    opacity: 0.92;
+  }
+  100% {
+    transform: translate3d(var(--snow-sway-c, 10px), 108cqh, 0) scale(0.9);
+    opacity: 0;
+  }
+}
+
+@keyframes goyangWiperSweep {
+  0%,
+  100% {
+    transform: rotate(-58deg);
+  }
+  50% {
+    transform: rotate(58deg);
+  }
+}
+
+@keyframes goyangThunderFlash {
+  0%,
+  92%,
+  100% {
+    opacity: 0;
+  }
+  94% {
+    opacity: 0.22;
+  }
+  96% {
+    opacity: 0.04;
+  }
+  98% {
+    opacity: 0.16;
+  }
+}
+
+.animate-goyang-rain {
+  animation: goyangRainFall linear infinite;
+  will-change: transform, opacity;
+}
+
+.animate-goyang-snow {
+  animation: goyangSnowFall linear infinite;
+  will-change: transform, opacity;
+}
+
+.animate-goyang-wiper {
+  transform-origin: 50% 100%;
+  animation: goyangWiperSweep 2.4s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-goyang-thunder {
+  animation: goyangThunderFlash 7.5s ease-in-out infinite;
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
